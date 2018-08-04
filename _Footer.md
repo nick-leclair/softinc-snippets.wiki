@@ -1,1 +1,1 @@
-Nickal 2018 Licensce: [MIT](https://github.com/Nicholas-LeClair/softinc-snippets/blob/master/LICENSE)
+[Nickal](https://github.com/Nicholas-LeClair) 2018 Licensce: [MIT](https://github.com/Nicholas-LeClair/softinc-snippets/blob/master/LICENSE)
